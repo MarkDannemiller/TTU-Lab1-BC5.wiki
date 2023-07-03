@@ -1,6 +1,6 @@
 # __Nautilus Team__ 
 
-### Mark Dannemiller
+### [Mark Dannemiller](https://darkondesignsolutions.wordpress.com/about/)
 <img src="https://static.wixstatic.com/media/47b27e_065bf0f3a7614ed69c74ae83bff97427~mv2.png/v1/fill/w_293,h_293,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Mark%20Headshot%20v2.png">
 
 ### Logan Barkowsky
