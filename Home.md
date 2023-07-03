@@ -1,3 +1,3 @@
-Welcome to the TTU Project Lab 1 Resources wiki!  This repository serves as the base for all Verilog code for Section 306 group 5.  Additionally, resources for other teams are included with tutorial pages in this wiki on usage.
+Welcome to the TTU Project Lab 1 Resources wiki!  Here you will find resources about how to start Lab 1 using the Basys3 and materials given to you at the start of each semester.  While your project will be different than the one showcased here, there are still commonalities among each year that are highlighted as tutorials in this wiki.  Our group utilized this repository in Spring 2023 as the base for all Verilog code for Dr. Clark Section 306 group 5.  Navigate the bar on the right for specific tutorials as well as a full code breakdown of our project so that you can determine what parts of our code fit your project and needs.
 
 ![](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Repo%20Images/DALLE%20NAUTILUS%20LOGO.png)
