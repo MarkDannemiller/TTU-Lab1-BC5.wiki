@@ -26,7 +26,7 @@ The second provided CAD resource is the Dagu 5 rover chassis, in a 3D format for
 <img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/dagu_5.JPG" width="60%">
 
 # Questions about Anything?
-If you have a question about this repository, the best way to ask would be through the issues section on the top of the page.  There, we can answer your question in a format where others can also see it in a stack overflow style discussion.  If you have a more personal question, you can email Mark at [mdannemi@ttu.edu](mdannemi@ttu.edu)\
+If you have a question about this repository, the best way to ask would be through the discussions section on the top of the page.  There, we can answer your question in a format where others can also see it in a stack overflow style discussion.  You can also form an issue if you wish to bring up an issue with the code, CAD files, or Wiki (for example, tutorials are outdated or picture references are gone).  If you have a more personal question, you can email Mark at [mdannemi@ttu.edu](mdannemi@ttu.edu)\
 \
 <img src="https://docs.github.com/assets/cb-33124/images/help/projects-v2/issue-create-form.png" width="30%">
 
