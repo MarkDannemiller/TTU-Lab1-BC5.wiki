@@ -5,3 +5,9 @@ Our group utilized this repository in Spring 2023 as the base for all Verilog co
 \
 \
 ![Cover Pic](https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/cover%20pic.PNG)
+\
+\
+# Navigating this Wiki
+# Questions about Anything?
+# Need a Tutorial on Something Else?
+# Quick References
