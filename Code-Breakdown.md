@@ -60,8 +60,9 @@ __Here are the modules in order of precedence and their function.  We will cover
 
 - Data Handler- DATA_HANDLER
 
-- IPS Array - IPS_ARRAY
-- Box Identifier - PDU
-- Ultrasonic Sensor - US_SENSOR
-- IR Decoder - IR_INPUT
-- Marble Delivery - MB_DELIVER
+- IPS Array - [IPS_ARRAY](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/IPS_ARRAY.v)
+- Box Identifier (PDU) - [BOX_ID](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/BOX_ID.v)
+- Ultrasonic Sensor - [US_SENSOR](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/US_SENSOR.v)
+- IR Decoder - [IR_INPUT](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/IR_INPUT.v)
+- Marble Delivery - [MB_DELIVER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/MB_DELIVER.v)
+- I2C Communications - [I2C_COMMS](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/I2C_COMMS.v)
