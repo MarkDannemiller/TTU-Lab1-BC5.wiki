@@ -16,7 +16,15 @@ The Nautilus team, Specifically Mark Dannemiller, developed a complex Verilog pr
 ![Code Breakdown](https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Nautilus%20Code%20Module%20Breakdown.drawio.png)
 
 ## CAD Resources
-Finally, we have also included two valuable resources for this lab.  The first is the 
+Finally, we have also included two valuable CAD resources for your project.  The first is a 2D AutoCAD .dwg of the Basys3.  This CAD file is completely dimensionally accurate and can be exported as a .png (included) for a graphic of the device.  You will be making a lot of presentations and writing a few papers.  We found that there are no renders of the Basys board out there, only photographs even on Digilent's main website.  For this reason, we cross referenced a few mechanical drawings and measured the components on the board to create a 2D graphic that is interactive.  See the section on *Basys3 CAD usage* for more details.\
+\
+<img src="https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Repo%20Images/example_presentation.JPG" width="60%">
+\
+\
+The second provided CAD resource is the Dagu 5 rover chassis, in a 3D format for Fusion 360 or any other CAD software through a .step file.  This chassis has been used for this lab for a while now, and there are very little resources on its dimensions online.  To avoid you having to measure the chassis and recreate a representation of it yourself, you can use the one that we have provided in this repository.  Happy tinkering!\
+\
+<img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/dagu_5.JPG" width="60%">
+
 # Questions about Anything?
 # Need a Tutorial on Something Else?
 # Quick References
