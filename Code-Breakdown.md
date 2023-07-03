@@ -1,5 +1,5 @@
 
-_This section is useful for anyone who is delving into our code for specific information or who is interested in learning how our project works and the usage of each Verilog component/module.  If you are looking for specific Verilog tutorials, see the pages tab on the right and click on the one that you need._
+_This section is useful for anyone who is delving into our code for specific information or who is interested in learning how our project works and the usage of each Verilog component/module.  The module overview section is also useful for you to briefly view the usefulness of each file for your project.  If you are looking for specific Verilog tutorials, see the pages tab on the right and click on the one that you need._
 
 <img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Nautilus%20Code%20Module%20Breakdown.drawio.png" width=75%><img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/sources.JPG" width=24%>
 
@@ -50,13 +50,15 @@ __Here are the modules in order of precedence and their function.  We will cover
 
 - Motor Control - [MOTOR_CTRL](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/MOTOR_CTRL.v)
     - Processes motor control logic via PWM by implementing a PWM Source and a 7-bit decimal mode specifying percent speed (7'd0=0% speed, 7'd100=100% speed).  This module also uses the L298 H-Bridge "braking" feature to stop the tracks more efficiently when mode is set to 0.  This module can be interrupted by a Current Control module when overcurrent is detected.
-- PWM Source - PWM_SRC
+
+- PWM Source - [PWM_SRC](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/PWM_SRC.v)
+    - A simple implementation of PWM contained within one module.  Defaults to 100 Hz operating frequency.  Separate implementations of this module can operate at different frequencies and the module can be used in 7 bit or 4 bit mode.  The 7 bit mode directly correlates the input mode to frequency like specified above in the motor controller.
 
 - Current Control - CURR_CTRL
 
 - ADC Handler - ADC_HANDLER
 
-- Display - DATA_HANDLER
+- Data Handler- DATA_HANDLER
 
 - IPS Array - IPS_ARRAY
 - Box Identifier - PDU
