@@ -26,6 +26,13 @@ The second provided CAD resource is the Dagu 5 rover chassis, in a 3D format for
 <img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/dagu_5.JPG" width="60%">
 
 # Questions about Anything?
-If you have a question about this repository, the best way to ask would be through the issues section on the top of the page.  There, we can answer your question in a format where others can also see it in a stack overflow manner.  If you have a more personal question, you can email Mark at [mdannemi@ttu.edu](mdannemi@ttu.edu)
+If you have a question about this repository, the best way to ask would be through the issues section on the top of the page.  There, we can answer your question in a format where others can also see it in a stack overflow style discussion.  If you have a more personal question, you can email Mark at [mdannemi@ttu.edu](mdannemi@ttu.edu)\
+\
+<img src="https://docs.github.com/assets/cb-33124/images/help/projects-v2/issue-create-form.png" width="30%">
+
 # Need a Tutorial on Something Else?
+There are several ways to suggest or create your own tutorial if you think that you have useful knowledge to share with other lab students or are seeking something that you cannot find on the internet.  We want this space to be collaborative and offer the best resources to TTU ECE Lab 1 students.  You can email [mdannemi@ttu.edu](mdannemi@ttu.edu) your concept for the tutorial in email/word format OR by creating an issue at the top of this repo.  Alternatively, if you create the tutorial using markdown or html, then that would be the best and easiest way for us to add your content to this page. \
+\
+Also, please create an issue or email me about ANY useful resources/links that you find and I will add them to the quick references below.  Do not let others travel the same path you did to find the answer to a difficult question!  The purpose of this space is for information sharing, and I would be willing to open repo permissions up to other likeminded people who are interested in the success of project lab students.
+
 # Quick References
