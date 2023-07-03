@@ -1,4 +1,4 @@
-This repository contains resources put together by the Nautilus Team, but it doesn't have to stay that way.  I want others to take initiative in this project and create amazing resources for Project Lab 1 and potentially other labs if resources are needed.
+This repository contains resources put together by the Nautilus Team, but it doesn't have to stay that way.  We want others to take initiative in this project and create amazing resources for Project Lab 1 and potentially other labs if resources are needed.
 
 # What is Nautilus?
 "Nautilus" in this repository refers to the rover platform that we have built, Nautilus.  This platform and its sister version, Cylon, were the result of our lab 1 experience.  The inspiration for the name came from the legendary submarine featured in _Twenty Thousand Leagues Under the Sea_ by Jules Verne. As for Cylon, that project was built for the ECE department for showcase to donors and engineering students during the summer of 2023.  It is inspired by the Cylon Raider from the TV show Battlestar Galactica.
