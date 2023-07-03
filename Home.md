@@ -4,4 +4,4 @@ Welcome to the TTU Project Lab 1 Resources wiki!  Here you will find resources a
 Our group utilized this repository in Spring 2023 as the base for all Verilog code for Dr. Clark Section 306 group 5.  Navigate the bar on the right for specific tutorials as well as a full code breakdown of our project so that you can determine what parts of our code fit your project and needs.
 \
 \
-![](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Repo%20Images/DALLE%20NAUTILUS%20LOGO.png)
+![Cover Pic](https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/cover%20pic.PNG)
