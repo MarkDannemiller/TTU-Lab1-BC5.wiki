@@ -14,3 +14,7 @@ Our team consisted of 3 members for Spring 2023. Mark Dannemiller (pictured cent
 \
 \
 <img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Group_Photo.jpeg" width=50%>
+
+_"WHY IS NAUTILUS?"_
+\
+\- Drax the destroyer
