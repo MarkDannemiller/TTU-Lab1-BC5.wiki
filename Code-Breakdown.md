@@ -41,4 +41,25 @@ module MORSE_DECODER (input enable, input clk, input[59:0] bitstream,
 endmodule
 ```
 
-If you need a good source for reading how modules work in Verilog, [here is one](https://www.chipverify.com/verilog/verilog-modules).  For this project, the modules and their files are all found in the Nautilus_L1.srcs folder, and you can reference the diagram above to see the hierarchy of which modules contain implementations of others.
+If you need a good source for reading how modules work in Verilog, [here is one](https://www.chipverify.com/verilog/verilog-modules).  For this project, the modules and their files are all found in the Nautilus_L1.srcs folder, and you can reference the diagram above to see the hierarchy displaying which modules contain implementations of others.
+\
+\
+__Here are the modules in order of precedence and their function.  We will cover the full breakdown of these modules in the next section.__
+- Top Module - [TOP](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/Top.v)
+    - The bridge between the I/O of the Basys 3 and the software.  This module contains all of the other modules within the system and interconnects them through wires, registers, and inputs/outputs with the [Basys 3 constraints file](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/BASYS_CONSTRAINTS.xdc) (the file specifying how the physical ports connect to our HDL designators)
+
+- Motor Control - [MOTOR_CTRL](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/MOTOR_CTRL.v)
+    - Processes motor control logic via PWM by implementing a PWM Source and a 7-bit decimal mode specifying percent speed (7'd0=0% speed, 7'd100=100% speed).  This module also uses the L298 H-Bridge "braking" feature to stop the tracks more efficiently when mode is set to 0.  This module can be interrupted by a Current Control module when overcurrent is detected.
+- PWM Source - PWM_SRC
+
+- Current Control - CURR_CTRL
+
+- ADC Handler - ADC_HANDLER
+
+- Display - DATA_HANDLER
+
+- IPS Array - IPS_ARRAY
+- Box Identifier - PDU
+- Ultrasonic Sensor - US_SENSOR
+- IR Decoder - IR_INPUT
+- Marble Delivery - MB_DELIVER
