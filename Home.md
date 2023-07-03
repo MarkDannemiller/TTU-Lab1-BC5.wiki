@@ -36,3 +36,35 @@ There are several ways to suggest or create your own tutorial if you think that 
 Also, please create an issue or email me about ANY useful resources/links that you find and I will add them to the quick references below.  Do not let others travel the same path you did to find the answer to a difficult question!  The purpose of this space is for information sharing, and I would be willing to open repo permissions up to other likeminded people who are interested in the success of project lab students.
 
 # Quick References
+
+### L298 H-Bridge
+https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf \
+https://www.st.com/en/motor-drivers/l298.html
+
+### Digilent Basys3
+https://digilent.com/reference/programmable-logic/BASYS-3/reference-manual \
+https://digilent.com/reference/_media/reference/programmable-logic/basys-3/basys3_rm.pdf
+
+### XADC
+https://digilent.com/reference/programmable-logic/basys-3/demos/xadc \
+https://digilent.com/reference/programmable-logic/basys-3/demos/xadc \
+https://sites.google.com/a/umn.edu/mxp-fpga/home/vivado-notes/basys3-analog-to-digital-converter-xadc?authuser=0
+
+### Dagu 5 Rover Chassis
+https://www.amazon.com/Dagu-Rover-5-Tracked-Chassis/dp/B012NNLW5I
+
+### Fuse Hardware Overcurrent
+https://components101.com/articles/choosing-between-slow-blow-and-fast-blow-fuse-for-power-protection
+
+### IR Receiver
+https://www.mouser.com/datasheet/2/414/OP793-798-30653.pdf
+
+### LM339AN Comparator
+https://www.mouser.com/ProductDetail/Texas-Instruments/LM339AN?qs=1K8%2FAQHn5WSCSHd9i2YBEw%3D%3D
+
+### Optocoupler
+https://www.mouser.com/ProductDetail/Renesas-Electronics/PS2501A-1-A?qs=qSfuJ%252Bfl%2Fd7R4fUaKechXQ%3D%3D
+
+### Verilog I2C Implementation
+https://github.com/AdriaanSwan/Verilog-I2C-Slave/blob/master/Verilog/I2CTest.v \
+https://marcteyssier.com/uduino/
