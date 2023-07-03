@@ -13,7 +13,7 @@ The Nautilus Team will also be referenced sometimes as just "Nautilus" but know 
 Our team consisted of 3 members for Spring 2023. Mark Dannemiller (pictured center) lead the software and mechanical design for Nautilus.  Logan Barkowsky (pictured left) lead the PCB design, electronic protoboard manufacturing, and 3D Printing portions of the project.  Brett Fischbuch (pictured right) lead project management/budget, rover assembly, research, presentation formatting, and final report formatting for the entire team.  Throughout this project, the 3 learned each other's strengths and how to correctly delegate all tasks using MS Teams and source control through GitHub.  Realizing the utility of publishing this experience online for others to see, this repository has turned into a hub for ECE Project Lab 1 resources.
 \
 \
-<img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Group_Photo.jpeg" width=50%>
+<img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Group_Photo.jpeg" width=75%>
 
 _"WHY IS NAUTILUS?"_
 \
