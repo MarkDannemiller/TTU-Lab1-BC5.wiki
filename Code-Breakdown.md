@@ -1,7 +1,7 @@
 
 _This section is useful for anyone who is delving into our code for specific information or who is interested in learning how our project works and the usage of each Verilog component/module.  The module overview section is also useful for you to briefly view the usefulness of each file for your project.  If you are looking for specific Verilog tutorials, see the pages tab on the right and click on the one that you need._
 
-<img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Nautilus%20Code%20Module%20Breakdown.drawio.png" width=75%><img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/sources.JPG" width=24%>
+<img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/Nautilus%20Code%20Module%20Breakdown.drawio.png" width=75%><img src="https://raw.githubusercontent.com/MarkDannemiller/TTU-Lab1-BC5/main/Repo%20Images/sources.JPG" width=21.8%>
 
 \
 \
