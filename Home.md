@@ -1,4 +1,6 @@
-Welcome to the **TTU Project Lab 1 Resources Wiki**!  Here you will find resources about how to start Lab 1 using the Basys 3 and materials given to you at the start of each semester.  While your project will be different than the one showcased here, there are still commonalities among each year that are highlighted as tutorials in this wiki.  This tutorial series should stay relevant as long as the ECE Department continues the use of the Digilent Basys 3 FPGA as the central controller for this class.
+Welcome to the **TTU Project Lab 1 Resources Wiki**!  
+\
+Here you will find resources about how to start Lab 1 using the Basys 3 and materials given to you at the start of each semester.  While your project will be different than the one showcased here, there are still commonalities among each year that are highlighted as tutorials in this wiki.  This tutorial series should stay relevant as long as the ECE Department continues the use of the Digilent Basys 3 FPGA as the central controller for this class.
 \
 \
 Our group utilized this repository in Spring 2023 as the base for all Verilog code for Dr. Clark Section 306 group 5.  Navigate the bar on the right for specific tutorials as well as a full code breakdown of our project so that you can determine what parts of our code fit your project and needs.
