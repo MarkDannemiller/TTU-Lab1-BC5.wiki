@@ -64,8 +64,10 @@ __Here are the modules in order of precedence and their function.  We will cover
    - This module contains the code required to display debug information from the Nautilus system.  All debug registers from other modules feed the Data Handler so that different aspects of the system can be debugged externally.  It displays data on the Basys 7-Segment display and passes data from other modules into a 20-byte register that is sent to an ESP8266 over I2C.  That ESP8266 communicates the data over WiFi and to an LCD screen.  The 7-Segment display code is easy to understand, and the I2C should only be implemented by more advanced Verilog users.
 
 - IPS Array - [IPS_ARRAY](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/IPS_ARRAY.v)
+   - This module handles the IPS sensor inputs for the purpose of metallic tape detection and subsequent track navigation.  The algorithm for track navigation is full-proof to handle any angle of tape and can even navigate crossing paths while maintaining direction.  This module switches between 4 states: FORWARD, REVERSE, ROTATE, and FORWARD_SPECIAL in a complex state machine to determine track direction and prevent the rover from exiting.  See the navigation flow chart*** for more information.
 
 - Box Identifier (PDU) - [BOX_ID](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/BOX_ID.v)
+   - 
 
 - Ultrasonic Sensor - [US_SENSOR](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/US_SENSOR.v)
 
