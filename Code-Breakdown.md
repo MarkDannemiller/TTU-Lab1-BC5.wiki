@@ -55,11 +55,13 @@ __Here are the modules in order of precedence and their function.  We will cover
     - A simple implementation of PWM contained within one module.  Defaults to 100 Hz operating frequency.  Separate implementations of this module can operate at different frequencies and the module can be used in 7 bit or 4 bit mode.  The 7 bit mode directly correlates the input mode to frequency like specified above in the motor controller.
 
 - Current Control - [CURR_CTRL](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/CURR_CTRL.v)
-    - Converts raw ADC data into amps based off a known shunt resistor value of 1 Ohm.  This module samples the ADC data and overflows if a high current over 1 A exists for a measurable amount of time.  Two of these modules exist, one for each motor.  If overflow is detected, then an interrupt signal is outputted to disable the motor controller.
+    - Converts raw ADC data into amp data based off a known shunt resistor value of 1 Ohm.  This module samples the ADC data and overflows if a high current over 1 A exists for a measurable amount of time.  Two of these modules exist, one for each motor.  If overflow is detected, then an interrupt signal is outputted to disable the motor controller.
 
 - ADC Handler - [ADC_HANDLER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/ADC_HANDLER.v)
+   - Handles input/output signals from the ADC wizard.  The wizard sequences multiple pins on the Basys board and reads the analog-digital-conversion of signal from those pins.  This module splits that data into the multiple channels as output wires.  Other modules, such as the Current Control module, interprets the ADC data.  In the section for setting up the ADC Wizard***, you will find more useful information for this module.
 
-- Data Handler- [DATA_HANDLER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/DATA_HANDLER.v)
+- Data Handler - [DATA_HANDLER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/DATA_HANDLER.v)
+   - This module contains the code required to display debug information from the Nautilus system.  All debug registers from other modules feed the Data Handler so that different aspects of the system can be debugged externally.  It displays data on the Basys 7-Segment display and passes data from other modules into a 20-byte register that is sent to an ESP8266 over I2C.  That ESP8266 communicates the data over WiFi and to an LCD screen.  The 7-Segment display code is easy to understand, and the I2C should only be implemented by more advanced Verilog users.
 
 - IPS Array - [IPS_ARRAY](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/IPS_ARRAY.v)
 
