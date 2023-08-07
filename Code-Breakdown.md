@@ -55,6 +55,7 @@ __Here are the modules in order of precedence and their function.  We will cover
     - A simple implementation of PWM contained within one module.  Defaults to 100 Hz operating frequency.  Separate implementations of this module can operate at different frequencies and the module can be used in 7 bit or 4 bit mode.  The 7 bit mode directly correlates the input mode to frequency like specified above in the motor controller.
 
 - Current Control - [CURR_CTRL](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/CURR_CTRL.v)
+    - Converts raw ADC data into amps based off a known shunt resistor value of 1 Ohm.  This module samples the ADC data and overflows if a high current over 1 A exists for a measurable amount of time.  Two of these modules exist, one for each motor.  If overflow is detected, then an interrupt signal is outputted to disable the motor controller.
 
 - ADC Handler - [ADC_HANDLER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/ADC_HANDLER.v)
 
