@@ -67,6 +67,7 @@ __Here are the modules in order of precedence and their function.  We will cover
    - This module handles the IPS sensor inputs for the purpose of metallic tape detection and subsequent track navigation.  The algorithm for track navigation is full-proof to handle any angle of tape and can even navigate crossing paths while maintaining direction.  This module switches between 4 states: FORWARD, REVERSE, ROTATE, and FORWARD_SPECIAL in a complex state machine to determine track direction and prevent the rover from exiting.  See the navigation flow chart*** for more information.
 
 - Box Identifier (PDU) - [BOX_ID](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/BOX_ID.v)
+   - Monitors the ultrasonic sensors and interrupts the drive state of the robot to scan an infrared signal emitted by an IR emitter.  
 
 - Ultrasonic Sensor - [US_SENSOR](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/US_SENSOR.v)
 
