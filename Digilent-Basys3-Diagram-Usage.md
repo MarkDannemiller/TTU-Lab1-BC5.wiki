@@ -12,5 +12,6 @@ The toggle switches on the Basys3 are used for both debugging the board and one 
 ## Dropdown LEDs
 Similarly to the toggle switches, these LEDs have dropdowns for selecting their color or "OFF."  More states can be added through the block manager.
 ## Dropdown 7-Segment Display
+With 16 options for hexadecimal characters, the 4 digits of the 7-segment display can be controlled via drop-down.  The Block Editor can be used to add more options to the digits if necessary.
 ### Adding Additional options using the AutoCAD Block Editor
 ## Layer Manager
