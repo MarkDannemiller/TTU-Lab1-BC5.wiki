@@ -70,9 +70,13 @@ __Here are the modules in order of precedence and their function.  We will cover
    - Monitors the ultrasonic sensors and interrupts the drive state of the robot to scan an infrared signal emitted by an IR emitter.  This module manages all the timings for scanning, dispensing, and determining how long to wait before detecting another box.
 
 - Ultrasonic Sensor - [US_SENSOR](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/US_SENSOR.v)
+   - This module is designed to interface with an ultrasonic sensor to measure distances and provide filtered detection outputs. It generates trigger signals, measures the time taken for the echo to return, and detects objects based on distance calculations and filtering.
 
 - IR Decoder - [IR_INPUT](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/IR_INPUT.v)
+   - The provided Verilog code consists of two modules, IR_INPUT and MORSE_DECODER, which together work to decode an infrared (IR) Morse code signal.  The IR_INPUT module processes IR Morse code pulses and generates a bit stream, while the MORSE_DECODER module takes this bit stream and decodes it into Morse code characters.
 
 - Marble Delivery - [MB_DELIVER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/new/MB_DELIVER.v)
+   - The Verilog code defines a module named MB_DELIVER, which operates 3 servo gates based on a 3-bit input signal and generates PWM outputs for controlling the servo positions.  This module fulfills the marble delivery portion of the project and is activated by the PDU module.
 
 - I2C Communications - [I2C_COMMS](https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Nautilus%20Code/Nautilus_L1.srcs/sources_1/I2C_COMMS.v)
+   - The I2C_COMMS module facilitates I2C communication by sending and receiving 20 bytes of data through the SDA and SCL lines. It handles start and stop conditions, address and data reception, ACK generation, and data transmission. This module allows the exchange of data between the module and an ESP device using the I2C protocol, following the defined communication cycle and addressing scheme.
