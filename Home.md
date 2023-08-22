@@ -1,4 +1,4 @@
-Welcome to the **TTU Project Lab 1 Resources Wiki**!  
+Welcome to the **TTU Project Lab 1 Resources Wiki**!  Drop down "pages" on the right of this page to access the rest of the Wiki pages. \
 \
 Here you will find resources about how to start Lab 1 using the Basys 3 and materials given to you at the start of each semester.  While your project will be different than the one showcased here, there are still commonalities among each year that are highlighted as tutorials in this wiki.  This tutorial series should stay relevant as long as the ECE Department continues the use of the Digilent Basys 3 FPGA as the central controller for this class.
 \
