@@ -1,5 +1,5 @@
 # __Nautilus Team__ 
-[More About This Group](https://github.com/MarkDannemiller/TTU-Lab1-BC5/wiki/2---About-this-Group)
+[More About This Group](https://github.com/MarkDannemiller/TTU-Lab1-BC5/wiki/2-%E2%80%90-About-this-Group)
 
 
 ### [Mark Dannemiller](https://darkondesignsolutions.wordpress.com/about/)
