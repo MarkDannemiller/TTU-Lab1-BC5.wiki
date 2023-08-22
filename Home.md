@@ -32,6 +32,11 @@ If you have a question about this repository, the best way to ask would be throu
 \
 <img src="https://docs.github.com/assets/cb-33124/images/help/projects-v2/issue-create-form.png" width="30%">
 
+# Help Grow these Resources!
+This repository will not have everything that you need, but hopefully it offers some helpful tips for starting out in project lab 1 and for programming the Basys 3 board.  If you find any other useful resources online that you believe will help other/future students build their projects faster and without unnecessary difficulty, please reach out with either information about those resources or with a Word Document detailing the subject!  If you want to hold a special place in my heart, write the page in Markdown (.md) format so that it can be directly uploaded to this repository.  We are looking for more students to help grow this repository and resources it contains, and anything that can be reused by others should be added to this repository. All it takes is either cloning the repository and submitting a pull request OR emailing me the materials to add (mdannemi@ttu.edu).\
+\
+Additionally, drop a line to me via email if you wish to be added to this repository as a contributor to directly make modifications to the Wiki and add to the Team Resources.
+
 # Need a Tutorial on Something Else?
 There are several ways to suggest or create your own tutorial if you think that you have useful knowledge to share with other lab students or are seeking something that you cannot find on the internet.  We want this space to be collaborative and offer the best resources to TTU ECE Lab 1 students.  You can email [mdannemi@ttu.edu](mdannemi@ttu.edu) your concept for the tutorial in email/word format OR by creating an issue at the top of this repo.  Alternatively, if you create the tutorial using markdown or html, then that would be the best and easiest way for us to add your content to this page. \
 \
