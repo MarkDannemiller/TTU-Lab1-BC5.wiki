@@ -40,3 +40,5 @@ Any of the colors of the model can be modified using the ["Layer Manager"](https
 \
 ![BASYS_CAD_LAYER_MANAGER](https://github.com/MarkDannemiller/TTU-Lab1-BC5/assets/45971873/4b0e36dd-5802-4303-8cd9-52bea1d1a8eb)
 
+## Printing to PDF or PNG
+
