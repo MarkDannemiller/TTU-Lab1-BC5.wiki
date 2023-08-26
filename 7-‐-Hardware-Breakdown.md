@@ -1,0 +1,5 @@
+_Throughout ECE 3311, many basic circuit elements will be used to interface sensors with the supplied FPGA, convert signals, and create basic circuits that will allow the student to complete the assigned project. Among the most common electronic components used in Project Lab to create proprietary circuits are the comparator, optocoupler, voltage regulator, and the resistor. Along with creating circuits and basic electronics, the students will also use some supplied electronics, mainly a Digilent BASYS 3 FPGA Board and the TTU H-Bridge circuit. This section will cover how to use some basic electronic components, how the supplied materials work, and some basic concepts that will help the student create a more polished and powerful project through their semester in the ECE Robotics Project Lab._
+
+<img src = "https://github.com/MarkDannemiller/TTU-Lab1-BC5/blob/main/Repo%20Images/H-Bridge%20Photo.jpg" width = 60%>
+\
+\
