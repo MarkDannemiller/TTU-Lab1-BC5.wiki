@@ -28,8 +28,8 @@ The supplied rover chassis has two DC motors integrated with a protective induct
 \
 The direction a DC motor spins is dependent on the polarity of the signal applied. Most DC motors have pigtails or leads extending from their contact points that are different colors, in the case of ECE 3311, they are red and black. When the power is applied to the red wire, and ground is applied to the black wire, this will spin the motor and drive the rover forward. To reverse the rover, the polarity can be switched. The facilitator of this is the TTU L298 Dual H-Bridge Circuit that interfaces with the BASYS 3 FPGA and allows the polarity of the signal to be changed based upon which input pins are made high.   \
 \
-![image](https://github.com/MarkDannemiller/TTU-Lab1-BC5/assets/45971873/50501bde-ab75-4717-bb61-5893ad8fba72)
-Source: https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf
+![image](https://github.com/MarkDannemiller/TTU-Lab1-BC5/assets/45971873/50501bde-ab75-4717-bb61-5893ad8fba72) \
+Photo Reference: https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf
 \
 \
 To effectively control the speed of a DC motor, a concept called pulse width modulation (PWM), also known and possibly better understood as pulse duration modulation (PDM), must be thoroughly understood, and applied. When applying a constant DC signal to a DC motor, a smaller voltage applied will result in a slower speed, but it also results in the motor’s torque capabilities being neutered as speed and voltage decrease, making voltage or power modulation an ineffective method in motor control. To counteract this, PWM is applied, which allows the speed of the motor to be modulated while maintaining most of the torque capabilities of the motor. Simply, PWM is rapidly switching the signal from 100% to 0% at a certain switching frequency. This signal, when visualized, is a square wave with a period spanning an amount of time set by the user. Within this period, a duty cycle is applied, which is the proportion of the period that the signal is high. This duty cycle controls the speed of the motor.
