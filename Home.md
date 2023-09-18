@@ -57,7 +57,6 @@ https://www.amazon.com/Dagu-Rover-5-Tracked-Chassis/dp/B012NNLW5I
 
 ### XADC (One Software OC Option)
 https://digilent.com/reference/programmable-logic/basys-3/demos/xadc \
-https://digilent.com/reference/programmable-logic/basys-3/demos/xadc \
 https://sites.google.com/a/umn.edu/mxp-fpga/home/vivado-notes/basys3-analog-to-digital-converter-xadc?authuser=0
 
 ### LM339AN Comparator (Another Software OC Option)
