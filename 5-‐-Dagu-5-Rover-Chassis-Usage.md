@@ -1,1 +1,1 @@
-Found under the Team Resources section, we have included a full 3D design of the rover chassis that ECE students at TTU use each year to complete their PL1 projects.
+Found under the [Team Resources section](https://github.com/MarkDannemiller/TTU-Lab1-BC5/tree/main/Team%20Resources/BASYS%203%20Diagrams), we have included a full 3D design of the rover chassis that ECE students at TTU use each year to complete their PL1 projects.
